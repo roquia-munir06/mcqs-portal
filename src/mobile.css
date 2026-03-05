@@ -1,0 +1,897 @@
+/* NAVTCC Test App - Global Mobile Responsive Styles */
+/* Import this file in your main App.js component */
+
+/* ============================================
+   MOBILE DEVICES (Phones, up to 768px)
+   ============================================ */
+
+@media only screen and (max-width: 768px) {
+  /* ===== GLOBAL RESETS & BASE STYLES ===== */
+  .dashboard-header {
+    align-items: flex-start !important;
+    padding-top: 10px !important;
+  }
+  
+  .user-name {
+    margin-top: 5px !important;
+  }
+  
+  .btn-logout {
+    margin-top: 35px !important;
+    height: 30px !important;
+    padding: 8px 15px !important;
+  }
+  
+  /* Prevent horizontal scroll */
+  html, body {
+    overflow-x: hidden !important;
+    max-width: 100% !important;
+  }
+  
+  /* Base font adjustment */
+  body {
+    font-size: 13px !important; /* Reduced from 14px */
+    line-height: 1.4 !important;
+  }
+  
+  /* Container adjustments */
+  .container, .container-fluid {
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+  
+  /* App container */
+  .App {
+    height: 100vh;
+    overflow-y: auto;
+  }
+  
+  /* GLOBAL MOBILE OPTIMIZATIONS */
+  * {
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  /* ===== LANGUAGE SELECTION SCREEN ===== */
+  
+  .language-selection-container {
+    padding: 20px 15px !important;
+    min-height: 100vh !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+  
+  .language-selection-card {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 20px 15px !important;
+    margin: 0 !important;
+  }
+  
+  .language-header {
+    margin-bottom: 30px !important;
+  }
+  
+  .portal-title {
+    font-size: 1.5rem !important; /* Reduced from 1.8rem */
+    text-align: center !important;
+    margin-bottom: 15px !important;
+  }
+  
+  .language-instruction {
+    font-size: 0.9rem !important; /* Reduced from 1rem */
+    text-align: center !important;
+    padding: 0 10px !important;
+  }
+  
+  .language-options {
+    flex-direction: column !important;
+    gap: 20px !important;
+    width: 100% !important;
+  }
+  
+  .language-option {
+    width: 100% !important;
+    max-width: 300px !important;
+    margin: 0 auto !important;
+    padding: 20px 15px !important;
+    border-radius: 15px !important;
+  }
+  
+  .flag-container {
+    width: 70px !important;
+    height: 70px !important;
+  }
+  
+  .flag-image {
+    width: 60px !important;
+    height: 60px !important;
+  }
+  
+  .language-details {
+    text-align: center !important;
+  }
+  
+  .language-name-urdu,
+  .language-name-english {
+    font-size: 1.5rem !important; /* Reduced from 1.8rem */
+    margin-bottom: 5px !important;
+  }
+  
+  .language-label {
+    font-size: 0.9rem !important; /* Reduced from 1rem */
+  }
+  
+  .divider {
+    font-size: 1rem !important; /* Reduced from 1.2rem */
+    margin: 10px auto !important;
+  }
+  
+  /* ===== LOGIN SCREEN ===== */
+  
+  .login-container {
+    padding: 20px 15px !important;
+    min-height: 100vh !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+  
+  .login-card {
+    width: 100% !important;
+    max-width: 400px !important;
+    padding: 25px 15px !important; /* Reduced from 30px 20px */
+    margin: 0 !important;
+  }
+  
+  .logo-container {
+    margin-bottom: 20px !important;
+  }
+  
+  .logo-circle {
+    width: 70px !important; /* Reduced from 80px */
+    height: 70px !important; /* Reduced from 80px */
+  }
+  
+  .login-card h2 {
+    font-size: 1.5rem !important; /* Reduced from 1.8rem */
+    margin-bottom: 20px !important; /* Reduced from 25px */
+    text-align: center !important;
+  }
+  
+  .form-group {
+    margin-bottom: 15px !important; /* Reduced from 20px */
+  }
+  
+  .form-group input {
+    font-size: 14px !important; /* Reduced from 16px */
+    padding: 10px 12px !important; /* Reduced from 12px 15px */
+    height: 42px !important; /* Reduced from 48px */
+  }
+  
+  .center-button {
+    width: 100% !important;
+    height: 42px !important; /* Reduced from 48px */
+    font-size: 14px !important; /* Reduced from 16px */
+  }
+  
+  /* ===== DASHBOARD ===== */
+  
+  .welcome-section {
+    margin-bottom: 20px !important; /* Reduced from 25px */
+    padding: 12px !important; /* Reduced from 15px */
+    text-align: center !important;
+  }
+  
+  .welcome-section h1 {
+    font-size: 1.5rem !important; /* Reduced from 1.8rem */
+    margin-bottom: 8px !important; /* Reduced from 10px */
+  }
+  
+  .welcome-section p {
+    font-size: 0.9rem !important; /* Reduced from 1rem */
+    margin-bottom: 8px !important; /* Reduced from 10px */
+  }
+  
+  .categories-count {
+    font-size: 0.9rem !important; /* Reduced from 1rem */
+  }
+  
+  .dashboard-main-content {
+    height: calc(100vh - 250px) !important; /* Reduced from 300px */
+    padding: 8px 5px !important; /* Reduced from 10px 5px */
+  }
+  
+  .categories-grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)) !important; /* Reduced from 250px */
+    gap: 12px !important; /* Reduced from 15px */
+  }
+  
+  .category-card {
+    padding: 12px !important; /* Reduced from 15px */
+  }
+  
+  .category-icon {
+    font-size: 2rem !important; /* Reduced from 2.5rem */
+    margin-bottom: 12px !important; /* Reduced from 15px */
+  }
+  
+  .category-card h3 {
+    font-size: 1.1rem !important; /* Reduced from 1.3rem */
+    margin-bottom: 8px !important; /* Reduced from 10px */
+    min-height: 2.5rem !important; /* Reduced from 3rem */
+  }
+  
+  .questions-count {
+    font-size: 0.8rem !important; /* Reduced from 0.9rem */
+    margin-bottom: 12px !important; /* Reduced from 15px */
+  }
+  
+  .button-container {
+    margin-bottom: 8px !important; /* Reduced from 10px */
+  }
+  
+  .btn-start {
+    width: 100% !important;
+    height: 40px !important; /* Reduced from 45px */
+    font-size: 14px !important; /* Reduced from 16px */
+  }
+  
+  .no-questions-warning,
+  .manual-indicator {
+    font-size: 0.7rem !important; /* Reduced from 0.8rem */
+  }
+  
+  /* ===== USER TEST INTERFACE ===== */
+  
+  /* Container adjustments */
+  [style*="container"] {
+    max-width: 100% !important;
+    padding-left: 8px !important; /* Reduced from 10px */
+    padding-right: 8px !important; /* Reduced from 10px */
+    overflow-x: hidden !important;
+  }
+  
+  /* REMOVE SCROLLBARS */
+  [style*="contentWrapper"],
+  [style*="questionArea"],
+  [style*="optionsArea"] {
+    overflow: hidden !important;
+    overflow-y: visible !important;
+  }
+  
+  /* Force no scrolling in question area */
+  [style*="questionArea"] {
+    max-height: none !important;
+    height: auto !important;
+  }
+  
+  /* Top Navigation - Stack vertically */
+  [style*="topNav"] {
+    flex-direction: column !important;
+    height: auto !important;
+    min-height: 50px !important; /* Added */
+    padding: 8px 10px !important; /* Reduced from 10px 15px */
+    gap: 5px !important; /* Reduced from 10px */
+  }
+  
+  [style*="topNavLeft"],
+  [style*="topNavCenter"],
+  [style*="topNavRight"] {
+    width: 100% !important;
+    justify-content: center !important;
+    margin: 2px 0 !important; /* Reduced from 5px 0 */
+    padding: 0 !important;
+  }
+  
+  [style*="progressSection"] {
+    width: 100% !important;
+    flex-direction: column !important;
+    gap: 5px !important; /* Reduced from 10px */
+    padding: 0 !important;
+  }
+  
+  [style*="sectionCompleteButton"] {
+    width: 100% !important;
+    height: 35px !important; /* Reduced from 45px */
+    font-size: 13px !important; /* Reduced from 16px */
+    padding: 5px 10px !important;
+  }
+  
+  [style*="progressBarContainer"] {
+    width: 100% !important;
+    margin-top: 5px !important; /* Reduced from 10px */
+  }
+  
+  [style*="progressBarBackground"] {
+    width: 100% !important;
+    height: 8px !important; /* Added */
+  }
+  
+  [style*="timeSection"] {
+    text-align: center !important;
+    font-size: 13px !important; /* Added */
+  }
+  
+  [style*="clockIcon"] {
+    font-size: 1.2rem !important; /* Reduced from 1.5rem */
+    margin-right: 5px !important; /* Added */
+  }
+  
+  [style*="questionSectionContainer"] {
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+  }
+  
+  [style*="questionInfo"],
+  [style*="sectionInfo"] {
+    display: flex !important;
+    align-items: center !important;
+    gap: 5px !important; /* Reduced from 8px */
+    font-size: 13px !important; /* Added */
+  }
+  
+  /* Secondary Nav - Stack vertically */
+  [style*="secondaryNav"] {
+    flex-direction: column !important;
+    height: auto !important;
+    min-height: 45px !important; /* Added */
+    padding: 6px 10px !important; /* Reduced from 10px 15px */
+    gap: 5px !important; /* Reduced from 10px */
+  }
+  
+  [style*="secondaryNavLeft"],
+  [style*="secondaryNavRight"] {
+    width: 100% !important;
+    justify-content: center !important;
+  }
+  
+  /* Add spacing between secondary nav items */
+  [style*="secondaryNavLeft"] > *,
+  [style*="secondaryNavRight"] > * {
+    margin: 0 5px !important;
+  }
+  
+  /* Main Content - Stack sidebar above question */
+  [style*="mainContainer"] {
+    flex-direction: column !important;
+    gap: 10px !important; /* Reduced from 15px */
+    height: auto !important;
+    min-height: auto !important;
+    margin-bottom: 60px !important; /* Reduced from 70px */
+    padding: 5px !important; /* Reduced from 10px */
+  }
+  
+  [style*="questionSidebar"] {
+    width: 70px !important; /* Narrow sidebar */
+    height: auto !important;
+    padding: 10px !important; /* Reduced from 15px */
+    min-height: auto !important;
+    order: 2 !important;
+  }
+  
+  [style*="questionNumbersContainer"] {
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    gap: 4px !important; /* Reduced from 8px */
+    justify-content: center !important;
+  }
+  
+  [style*="questionNumberCircle"] {
+    width: 25px !important; /* Reduced from 35px */
+    height: 25px !important; /* Reduced from 35px */
+    font-size: 11px !important; /* Reduced from 14px */
+    margin: 1px !important;
+  }
+  
+  [style*="contentWrapper"] {
+    height: auto !important;
+    min-height: 400px !important; /* Reduced from 500px */
+    margin-bottom: 15px !important; /* Reduced from 20px */
+    order: 1 !important;
+  }
+  
+  [style*="questionArea"] {
+    padding: 12px !important; /* Reduced from 15px */
+    min-height: auto !important;
+    margin-bottom: 10px !important; /* Reduced from 15px */
+  }
+  
+  [style*="questionText"] {
+    font-size: 14px !important; /* Reduced from 16px */
+    line-height: 1.4 !important; /* Reduced from 1.5 */
+    margin: 0 !important;
+  }
+  
+  [style*="optionsArea"] {
+    gap: 6px !important; /* Reduced from 10px */
+    padding: 8px 3px !important; /* Reduced from 10px 5px */
+    margin-top: 10px !important; /* Reduced from 15px */
+  }
+  
+  [style*="optionRow"] {
+    padding: 8px 10px !important; /* Reduced from 12px 15px */
+    min-height: 45px !important; /* Reduced from 60px */
+    margin: 0 3px !important; /* Reduced from 0 5px */
+    border-radius: 6px !important;
+  }
+  
+  [style*="optionLeft"] {
+    position: absolute !important;
+    left: 8px !important; /* Reduced from 10px */
+    right: auto !important;
+    width: 25px !important; /* Reduced from 40px */
+    font-size: 13px !important; /* Added */
+  }
+  
+  [style*="optionRight"] {
+    padding-left: 35px !important; /* Reduced from 50px */
+    padding-right: 8px !important; /* Reduced from 15px */
+  }
+  
+  [style*="optionText"] {
+    font-size: 13px !important; /* Reduced from 15px */
+    line-height: 1.3 !important;
+  }
+  
+  /* Bottom Navigation - Stack buttons */
+  [style*="bottomFixedNav"] {
+    height: auto !important;
+    min-height: 55px !important; /* Added */
+    padding: 8px 10px !important; /* Reduced from 15px */
+    position: fixed !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    z-index: 1000 !important;
+  }
+  
+  [style*="bottomFixedNavContent"] {
+    flex-direction: column !important;
+    gap: 8px !important; /* Reduced from 10px */
+  }
+  
+  [style*="backButtonFixed"],
+  [style*="nextButtonFixed"] {
+    width: 100% !important;
+    height: 40px !important; /* Reduced from 45px */
+    font-size: 14px !important; /* Reduced from 16px */
+    padding: 8px 15px !important;
+  }
+  
+  /* Thank You Page */
+  [style*="thankYouContainer"] {
+    padding: 20px 15px !important;
+  }
+  
+  [style*="thankYouCard"] {
+    padding: 25px 20px !important;
+    width: 100% !important;
+  }
+  
+  [style*="thankYouTitle"] {
+    font-size: 1.5rem !important; /* Reduced from 1.8rem */
+  }
+  
+  [style*="thankYouMessage"] {
+    font-size: 0.9rem !important; /* Reduced from 1rem */
+  }
+  
+  [style*="backButton"] {
+    width: 100% !important;
+    height: 40px !important; /* Reduced from 45px */
+    font-size: 14px !important; /* Reduced from 16px */
+  }
+  
+  /* ===== MANUAL GUIDE MODAL ===== */
+  
+  .manual-guide-modal-overlay {
+    padding: 20px !important;
+    align-items: flex-start !important;
+    padding-top: 40px !important;
+  }
+  
+  .manual-guide-modal-container {
+    width: 95% !important;
+    max-width: 95% !important;
+    height: 90vh !important;
+    max-height: 90vh !important;
+    padding: 20px 15px !important;
+    margin: 0 !important;
+  }
+  
+  .modal-close-button {
+    top: 15px !important;
+    right: 15px !important;
+    width: 40px !important;
+    height: 40px !important;
+    font-size: 1.2rem !important;
+  }
+  
+  .manual-guide-header {
+    padding: 15px 0 !important;
+    margin-bottom: 15px !important;
+  }
+  
+  .manual-guide-header h2 {
+    font-size: 1.3rem !important; /* Reduced from 1.5rem */
+    margin-bottom: 10px !important;
+  }
+  
+  .guide-subtitle {
+    font-size: 0.85rem !important; /* Reduced from 0.95rem */
+    line-height: 1.4 !important;
+  }
+  
+  .manual-guide-content-wrapper {
+    height: calc(90vh - 200px) !important;
+  }
+  
+  .manual-guide-content {
+    flex-direction: column !important;
+    gap: 20px !important;
+  }
+  
+  .signs-section {
+    flex: none !important;
+    width: 100% !important;
+  }
+  
+  .image-section {
+    flex: none !important;
+    width: 100% !important;
+  }
+  
+  .signs-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)) !important;
+    gap: 12px !important;
+  }
+  
+  .sign-card {
+    padding: 10px !important;
+  }
+  
+  .sign-icon-container {
+    font-size: 1.3rem !important; /* Reduced from 1.5rem */
+    margin-bottom: 8px !important;
+  }
+  
+  .sign-english {
+    font-size: 0.85rem !important; /* Reduced from 0.9rem */
+    margin-bottom: 4px !important;
+  }
+  
+  .sign-urdu {
+    font-size: 0.75rem !important; /* Reduced from 0.8rem */
+    line-height: 1.3 !important;
+  }
+  
+  .guide-image-container {
+    margin-top: 20px !important;
+  }
+  
+  .guide-image {
+    max-height: 200px !important;
+    object-fit: contain !important;
+  }
+  
+  .image-caption {
+    font-size: 0.85rem !important; /* Reduced from 0.9rem */
+    margin-top: 10px !important;
+  }
+  
+  .manual-guide-footer {
+    padding: 15px 0 5px 0 !important;
+    margin-top: 15px !important;
+  }
+  
+  .instructions {
+    font-size: 0.85rem !important; /* Reduced from 0.95rem */
+    margin-bottom: 15px !important;
+    text-align: center !important;
+  }
+  
+  .btn-start-test {
+    width: 100% !important;
+    height: 45px !important; /* Reduced from 50px */
+    font-size: 14px !important; /* Reduced from 16px */
+  }
+  
+  /* ===== GENERAL BUTTON STYLES ===== */
+  
+  button {
+    min-height: 40px !important; /* Reduced from 44px */
+    min-width: 40px !important; /* Reduced from 44px */
+    font-size: 14px !important; /* Reduced from 16px */
+  }
+  
+  /* ===== FORMS & INPUTS ===== */
+  
+  input, select, textarea {
+    font-size: 14px !important; /* Reduced from 16px */
+    height: 42px !important; /* Reduced from 48px */
+  }
+  
+  /* ===== UTILITY CLASSES ===== */
+  
+  /* Hide on mobile */
+  .desktop-only {
+    display: none !important;
+  }
+  
+  /* Show on mobile */
+  .mobile-only {
+    display: block !important;
+  }
+  
+  /* Text alignment */
+  h1, h2, h3, h4, h5, h6 {
+    text-align: center !important;
+  }
+  
+  /* Reduce heading sizes */
+  h1 { font-size: 1.5rem !important; } /* Reduced from 1.8rem */
+  h2 { font-size: 1.3rem !important; } /* Reduced from 1.5rem */
+  h3 { font-size: 1.1rem !important; } /* Reduced from 1.3rem */
+  h4 { font-size: 1rem !important; }   /* Reduced from 1.2rem */
+  
+  /* UTILITY: ADD SPACING BETWEEN NAV ITEMS */
+  .nav-spacing > * {
+    margin: 0 8px !important;
+  }
+  
+  /* ENSURE NO HORIZONTAL SCROLL */
+  html, body, [style*="container"] {
+    max-width: 100vw !important;
+    overflow-x: hidden !important;
+  }
+}
+
+/* ============================================
+   SMALL PHONES (up to 480px) - FURTHER REDUCTION
+   ============================================ */
+@media only screen and (max-width: 480px) {
+  body {
+    font-size: 12px !important; /* Reduced from 13px */
+  }
+  
+  .language-selection-card {
+    padding: 15px 10px !important;
+  }
+  
+  .portal-title {
+    font-size: 1.3rem !important; /* Reduced from 1.5rem */
+  }
+  
+  .language-instruction {
+    font-size: 0.85rem !important; /* Reduced from 0.9rem */
+  }
+  
+  .language-option {
+    padding: 15px 10px !important;
+  }
+  
+  .flag-container {
+    width: 60px !important;
+    height: 60px !important;
+  }
+  
+  .flag-image {
+    width: 50px !important;
+    height: 50px !important;
+  }
+  
+  .language-name-urdu,
+  .language-name-english {
+    font-size: 1.3rem !important; /* Reduced from 1.5rem */
+  }
+  
+  /* Login */
+  .login-card {
+    padding: 20px 15px !important;
+  }
+  
+  .login-card h2 {
+    font-size: 1.3rem !important; /* Reduced from 1.5rem */
+  }
+  
+  /* Dashboard */
+  .dashboard-container {
+    padding: 10px !important;
+  }
+  
+  .dashboard-header {
+    padding: 12px !important;
+  }
+  
+  .welcome-section h1 {
+    font-size: 1.3rem !important; /* Reduced from 1.5rem */
+  }
+  
+  .categories-grid {
+    grid-template-columns: 1fr !important;
+  }
+  
+  .category-card {
+    padding: 12px !important;
+  }
+  
+  /* Test Interface */
+  [style*="questionNumberCircle"] {
+    width: 22px !important; /* Reduced from 30px */
+    height: 22px !important; /* Reduced from 30px */
+    font-size: 10px !important; /* Reduced from 12px */
+  }
+  
+  [style*="optionRow"] {
+    padding: 6px 8px !important; /* Reduced from 10px 12px */
+    min-height: 40px !important; /* Added */
+  }
+  
+  [style*="questionText"] {
+    font-size: 13px !important; /* Reduced from 15px */
+  }
+  
+  [style*="optionText"] {
+    font-size: 12px !important; /* Reduced from 14px */
+  }
+  
+  /* Navbars even smaller */
+  [style*="topNav"] {
+    min-height: 45px !important;
+    padding: 5px 8px !important;
+  }
+  
+  [style*="secondaryNav"] {
+    min-height: 40px !important;
+    padding: 4px 8px !important;
+  }
+  
+  /* Sidebar even narrower */
+  [style*="questionSidebar"] {
+  width:20px !important; /* Changed from 20px to 70px */
+  padding: 8px 5px !important;
+}
+  
+  /* Bottom nav even smaller */
+  [style*="bottomFixedNav"] {
+    min-height: 20px !important;
+    padding: 6px 8px !important;
+  }
+  
+  [style*="backButtonFixed"],
+  [style*="nextButtonFixed"] {
+    height: 35px !important;
+    font-size: 13px !important;
+  }
+  
+  /* Progress button smaller */
+  [style*="sectionCompleteButton"] {
+    height: 30px !important;
+    font-size: 12px !important;
+    padding: 4px 8px !important;
+  }
+  
+  /* Manual Guide */
+  .manual-guide-modal-container {
+    width: 98% !important;
+    padding: 15px 10px !important;
+  }
+  
+  .signs-grid {
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)) !important;
+    gap: 10px !important;
+  }
+  
+  .sign-card {
+    padding: 8px !important;
+  }
+  
+  .sign-english {
+    font-size: 0.85rem !important;
+  }
+  
+  .sign-urdu {
+    font-size: 0.75rem !important;
+  }
+}
+
+/* REST OF YOUR CSS REMAINS THE SAME - Keep everything after this point */
+/* ============================================
+   TABLET (768px to 1024px) - Optional
+   ============================================ */
+@media only screen and (min-width: 769px) and (max-width: 1024px) {
+  /* ... keep existing tablet styles ... */
+}
+
+/* ============================================
+   FORCE iOS INPUT FONT SIZE (Prevent zoom)
+   ============================================ */
+@media screen and (max-width: 768px) {
+  input[type="text"],
+  input[type="email"],
+  input[type="password"],
+  input[type="number"],
+  textarea,
+  select {
+    font-size: 14px !important; /* Reduced from 16px */
+  }
+}
+
+/* ============================================
+   TOUCH-FRIENDLY TAP TARGETS
+   ============================================ */
+@media (hover: none) and (pointer: coarse) {
+  button,
+  [role="button"],
+  .clickable,
+  [onClick] {
+    min-height: 40px !important; /* Reduced from 44px */
+    min-width: 40px !important; /* Reduced from 44px */
+  }
+  
+  input[type="checkbox"],
+  input[type="radio"] {
+    transform: scale(1.2);
+    margin-right: 8px;
+  }
+}
+
+/* ============================================
+   PREVENT TEXT OVERFLOW
+   ============================================ */
+@media (max-width: 768px) {
+  * {
+    overflow-wrap: break-word !important;
+    word-wrap: break-word !important;
+    hyphens: auto !important;
+  }
+}
+
+/* ============================================
+   PREVENT ZOOM ON INPUT FOCUS (iOS)
+   ============================================ */
+@media screen and (max-width: 768px) {
+  input, select, textarea {
+    font-size: 14px !important;
+  }
+  
+  /* Prevent textarea resize */
+  textarea {
+    resize: none !important;
+  }
+}
+@media screen and (max-height: 600px) {
+  /* Reduce heights further for short screens */
+  [style*="questionArea"] {
+    padding: 8px !important;
+  }
+  
+  [style*="optionRow"] {
+    min-height: 35px !important;
+    padding: 5px 8px !important;
+  }
+  
+  [style*="bottomFixedNav"] {
+    min-height: 45px !important;
+  }
+  
+  [style*="backButtonFixed"],
+  [style*="nextButtonFixed"] {
+    height: 30px !important;
+  }
+}
+
+
+@media (max-width: 768px) {
+  button.section-complete-btn {
+    min-height: 24px !important;   
+    height: auto !important;
+    padding: 4px 10px !important;
+    font-size: 12px !important;
+    line-height: 1.2 !important;
+  }
+}

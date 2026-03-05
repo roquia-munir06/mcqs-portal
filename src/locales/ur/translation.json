@@ -1,0 +1,46 @@
+{
+  "sidebar": {
+    "home": "ہوم",
+    "gallery": "گیلری",
+    "roquiaPersonal": "روقیہ - ذاتی",
+    "islamabad": "اسلام آباد",
+    "karachi": "کراچی",
+    "music": "موسیقی",
+    "pictures": "تصاویر",
+    "videos": "ویڈیوز"
+  },
+  "main": {
+    "desktop": "ڈیسک ٹاپ",
+    "downloads": "ڈاؤن لوڈز",
+    "documents": "دستاویزات",
+    "music": "موسیقی",
+    "screenshots": "اسکرین شاٹس",
+    "captures": "کیپچرز",
+    "assets": "اثاثے",
+    "public": "عوامی"
+  },
+  "search": {
+    "placeholder": "میری ایپ تلاش کریں"
+  },
+  "table": {
+    "name": "نام",
+    "dateModified": "تاریخ میں ترمیم",
+    "type": "قسم",
+    "size": "سائز",
+    "items": "اشیاء"
+  },
+  "common": {
+      "logout": "لاگ آؤٹ",
+    "build": "تعمیر",
+    "node_modules": "نوڈ_ماڈیولز",
+    "public": "عوامی",
+    "services": "خدمات",
+    "src": "ایس آر سی",
+    "buildZip": "بلڈ زپ",
+    "packageJson": "پیکیج جیسن",
+    "readme": "رہنما"
+  },
+  "footer": {
+    "selectFile": "مزید معلومات کے لیے ایک فائل منتخب کریں اور اپنا کلاؤڈ مواد شیئر کریں۔"
+  }
+}

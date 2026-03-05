@@ -1,0 +1,46 @@
+{
+  "sidebar": {
+    "home": "হোম",
+    "gallery": "গ্যালারি",
+    "roquiaPersonal": "রোকিয়া - ব্যক্তিগত",
+    "islamabad": "ইসলামাবাদ",
+    "karachi": "করাচি",
+    "music": "সঙ্গীত",
+    "pictures": "ছবি",
+    "videos": "ভিডিও"
+  },
+  "main": {
+    "desktop": "ডেস্কটপ",
+    "downloads": "ডাউনলোড",
+    "documents": "নথি",
+    "music": "সঙ্গীত",
+    "screenshots": "স্ক্রিনশট",
+    "captures": "ক্যাপচার",
+    "assets": "সম্পদ",
+    "public": "পাবলিক"
+  },
+  "search": {
+    "placeholder": "আমার অ্যাপ অনুসন্ধান করুন"
+  },
+  "table": {
+    "name": "নাম",
+    "dateModified": "সংশোধনের তারিখ",
+    "type": "ধরণ",
+    "size": "আকার",
+    "items": "আইটেম"
+  },
+  "common": {
+      "logout": "লগআউট",
+    "build": "বিল্ড",
+    "node_modules": "নোড_মডিউল",
+    "public": "পাবলিক",
+    "services": "সেবা",
+    "src": "এসআরসি",
+    "buildZip": "বিল্ড জিপ",
+    "packageJson": "প্যাকেজ জেসন",
+    "readme": "রিডমি"
+  },
+  "footer": {
+    "selectFile": "আরও তথ্য পেতে এবং আপনার ক্লাউড সামগ্রী শেয়ার করতে একটি একক ফাইল নির্বাচন করুন।"
+  }
+}

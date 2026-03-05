@@ -1,0 +1,46 @@
+{
+  "sidebar": {
+    "home": "Home",
+    "gallery": "Gallery",
+    "roquiaPersonal": "Roquia - Personal",
+    "islamabad": "Islamabad",
+    "karachi": "Karachi",
+    "music": "Music",
+    "pictures": "Pictures",
+    "videos": "Videos"
+  },
+  "main": {
+    "desktop": "Desktop",
+    "downloads": "Downloads",
+    "documents": "Documents",
+    "music": "Music",
+    "screenshots": "Screenshots",
+    "captures": "Captures",
+    "assets": "assets",
+    "public": "public"
+  },
+  "search": {
+    "placeholder": "Search my-app"
+  },
+  "table": {
+    "name": "Name",
+    "dateModified": "Date modified",
+    "type": "Type",
+    "size": "Size",
+    "items": "items"
+  },
+  "common": {
+      "logout": "Logout",
+    "build": "build",
+    "node_modules": "node_modules",
+    "public": "public",
+    "services": "services",
+    "src": "src",
+    "buildZip": "build.zip",
+    "packageJson": "package.json",
+    "readme": "README.md"
+  },
+  "footer": {
+    "selectFile": "Select a single file to get more information and share your cloud content."
+  }
+}

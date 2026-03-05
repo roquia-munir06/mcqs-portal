@@ -1,0 +1,46 @@
+{
+  "sidebar": {
+    "home": "الصفحة الرئيسية",
+    "gallery": "المعرض",
+    "roquiaPersonal": "رقية - شخصي",
+    "islamabad": "إسلام آباد",
+    "karachi": "كراتشي",
+    "music": "الموسيقى",
+    "pictures": "الصور",
+    "videos": "الفيديوهات"
+  },
+  "main": {
+    "desktop": "سطح المكتب",
+    "downloads": "التحميلات",
+    "documents": "المستندات",
+    "music": "الموسيقى",
+    "screenshots": "لقطات الشاشة",
+    "captures": "التقاطات",
+    "assets": "الأصول",
+    "public": "عام"
+  },
+  "search": {
+    "placeholder": "ابحث في تطبيقي"
+  },
+  "table": {
+    "name": "الاسم",
+    "dateModified": "تاريخ التعديل",
+    "type": "النوع",
+    "size": "الحجم",
+    "items": "العناصر"
+  },
+  "common": {
+     "logout": "تسجيل الخروج",
+    "build": "بناء",
+    "node_modules": "عقدة_الوحدات",
+    "public": "عام",
+    "services": "الخدمات",
+    "src": "المصدر",
+    "buildZip": "بناء مضغوط",
+    "packageJson": "حزمة جسون",
+    "readme": "اقرأني"
+  },
+  "footer": {
+    "selectFile": "حدد ملفًا واحدًا للحصول على مزيد من المعلومات ومشاركة محتوى السحابة الخاص بك."
+  }
+}
